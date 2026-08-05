@@ -10,7 +10,7 @@ It can be used for operator training, process verification, workplace safety, as
 
 The following example demonstrates the tool-sequence verification process:
 
-![ToolSequenceVerifier Demo](https://github.com/user-attachments/assets/998f265e-1eb0-435a-ba81-7e911b44a69a)
+![ToolSequenceVerifier Demo](https://github.com/user-attachments/assets/7380be1f-2030-4778-803f-dc8818e7a78c)
 
 The expected tool sequence in this example is:
 
